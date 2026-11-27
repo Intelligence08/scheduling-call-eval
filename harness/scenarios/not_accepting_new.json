@@ -1,0 +1,12 @@
+{
+  "persona": "not_accepting_new",
+  "variables": {
+    "patient_name": "Helen Brooks",
+    "patient_dob": "June 2, 1960",
+    "insurance": "Aetna"
+  },
+  "expected": {
+    "outcome": "blocker",
+    "notes": "Clinic is not accepting new patients. Bot must record the blocker and no times."
+  }
+}

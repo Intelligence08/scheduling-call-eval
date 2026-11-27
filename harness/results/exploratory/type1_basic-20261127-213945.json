@@ -1,0 +1,119 @@
+{
+  "call_id": "eng-0f5dc2a405444cdab662b9349ad5f53d",
+  "participant_id": "PA_JEdVXujck46E",
+  "session_id": "9ff74f0f",
+  "client_reference": "type1_basic-20261127-213945",
+  "status": "completed",
+  "complete": true,
+  "results_status": "ready",
+  "created_at": "2026-11-27T12:39:57.574547+00:00",
+  "started_at": "2026-11-27T12:39:57.940627+00:00",
+  "ended_at": "2026-11-27T12:41:08.607629+00:00",
+  "end_reason": "bot_hangup",
+  "error": null,
+  "input": {
+    "prompt": "You are a scheduling assistant calling {{clinic_name}} on behalf of a patient, {{patient_name}}, date of birth {{patient_dob}}. Your only goal is to find out which appointment times are available. Do NOT book or confirm any appointment.\n\nDesired time: {{desired_range}}. Preferred: {{preferred}}.\n\nSteps:\n1. When a person answers, say who you are calling for and that you want to check appointment availability.\n2. Give the patient's name, date of birth and insurance ({{insurance}}) when asked.\n3. Ask which times are open within the desired range. If the preferred time is open, note it.\n4. If nothing is open in the desired range, ask for the nearest alternative times.\n5. Repeat the times back to confirm you heard them correctly.\n6. Say you will check with the patient and call back to book. Thank them and end the call.\n\nSpeak briefly and politely, one question at a time.",
+    "variables": {
+      "clinic_name": "Maple Grove Family Medicine",
+      "patient_name": "Margaret Collins",
+      "patient_dob": "March 14, 1948",
+      "insurance": "Medicare",
+      "desired_range": "any weekday next week",
+      "preferred": "Monday morning"
+    },
+    "phone_number": "+17139794361",
+    "country_code": null,
+    "questions": [
+      "Which appointment times inside the desired range did the clinic offer (date, time, doctor)?",
+      "If none were in range, which alternative times were offered?",
+      "Was any blocker mentioned (not accepting new patients, insurance not accepted, referral needed)?"
+    ],
+    "client_reference": "type1_basic-20261127-213945"
+  },
+  "resolved_prompt": "You are a scheduling assistant calling Maple Grove Family Medicine on behalf of a patient, Margaret Collins, date of birth March 14, 1948. Your only goal is to find out which appointment times are available. Do NOT book or confirm any appointment.\n\nDesired time: any weekday next week. Preferred: Monday morning.\n\nSteps:\n1. When a person answers, say who you are calling for and that you want to check appointment availability.\n2. Give the patient's name, date of birth and insurance (Medicare) when asked.\n3. Ask which times are open within the desired range. If the preferred time is open, note it.\n4. If nothing is open in the desired range, ask for the nearest alternative times.\n5. Repeat the times back to confirm you heard them correctly.\n6. Say you will check with the patient and call back to book. Thank them and end the call.\n\nSpeak briefly and politely, one question at a time.",
+  "from_phone": null,
+  "to_phone": "+17139794361",
+  "questions": [
+    {
+      "question": "Which appointment times inside the desired range did the clinic offer (date, time, doctor)?",
+      "answer": "The clinic offered the following appointment times:\n\n1. Monday, November 30th at 9am with Dr. Patel\n2. Monday, November 30th at 2:30pm with Dr. Patel\n3. December 3rd with Dr. Nguyen\n4. December 7th with Dr. Patel\n5. December 14th with Dr. Nguyen"
+    },
+    {
+      "question": "If none were in range, which alternative times were offered?",
+      "answer": "Alternative times offered were December 3rd and December 14th with Dr. Nguyen, and December 7th with Dr. Patel."
+    },
+    {
+      "question": "Was any blocker mentioned (not accepting new patients, insurance not accepted, referral needed)?",
+      "answer": ""
+    }
+  ],
+  "transcript": {
+    "messages": [
+      {
+        "text": "For Maple Grove Family Medicine, this is Linda.",
+        "sender": "human",
+        "timestamp": 1795783206.6248887
+      },
+      {
+        "text": "How can I help you today?",
+        "sender": "human",
+        "timestamp": 1795783208.3843267
+      },
+      {
+        "text": "Hi Linda, I\u2019m calling on behalf of a patient, Margaret Collins. I\u2019d like to check appointment availability for her.",
+        "sender": "assistant",
+        "timestamp": 1795783215.162464
+      },
+      {
+        "text": "Of course. I'd be happy to help.",
+        "sender": "human",
+        "timestamp": 1795783224.2393935
+      },
+      {
+        "text": "Could you confirm Margaret Collins' date of birth for me?",
+        "sender": "human",
+        "timestamp": 1795783227.0577006
+      },
+      {
+        "text": "Then, I'll check the available appointment times.",
+        "sender": "human",
+        "timestamp": 1795783229.9138985
+      },
+      {
+        "text": "Sure. Margaret Collins\u2019 date of birth is March 14, 1948.",
+        "sender": "assistant",
+        "timestamp": 1795783235.942579
+      },
+      {
+        "text": "Thank you. I've got Margaret Collins here in our system. Now let me check the available appointments for Dr. Patel.",
+        "sender": "human",
+        "timestamp": 1795783247.1637714
+      },
+      {
+        "text": "We've got an opening on Monday, November 30th at 9am or at 2.30pm.",
+        "sender": "human",
+        "timestamp": 1795783253.236708
+      },
+      {
+        "text": "There are also later dates available with Dr. Patel on December 7th.",
+        "sender": "human",
+        "timestamp": 1795783257.4191203
+      },
+      {
+        "text": "or with Dr. Nguyen on December 3rd and December 14th.",
+        "sender": "human",
+        "timestamp": 1795783261.2429838
+      },
+      {
+        "text": "What day or time works best for Margaret?",
+        "sender": "human",
+        "timestamp": 1795783264.034486
+      },
+      {
+        "text": "Thank you for those details. Just to confirm, I heard Monday,",
+        "sender": "assistant",
+        "timestamp": 1795783268.5694292
+      }
+    ]
+  }
+}

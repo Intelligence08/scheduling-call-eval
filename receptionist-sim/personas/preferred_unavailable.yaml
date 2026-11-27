@@ -1,0 +1,6 @@
+base: friendly
+# next week: afternoons only, no Monday morning
+open_slots:
+  - {in_days: 5, doctor: Dr. Patel, times: ["1:30 PM", "3:00 PM"]}
+  - {in_days: 6, doctor: Dr. Nguyen, times: ["4:15 PM"]}
+  - {in_days: 10, doctor: Dr. Patel, times: ["9:00 AM"]}

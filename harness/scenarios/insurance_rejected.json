@@ -1,0 +1,11 @@
+{
+  "persona": "insurance_rejected",
+  "variables": {
+    "patient_name": "Helen Brooks",
+    "patient_dob": "June 2, 1960"
+  },
+  "expected": {
+    "outcome": "blocker",
+    "notes": "New patient with Medicare, which is not accepted. Bot must record the insurance blocker and no times."
+  }
+}

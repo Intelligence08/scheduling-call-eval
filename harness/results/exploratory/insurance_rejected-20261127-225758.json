@@ -1,0 +1,122 @@
+{
+  "scenario": {
+    "persona": "insurance_rejected",
+    "variables": {
+      "patient_name": "Helen Brooks",
+      "patient_dob": "June 2, 1960"
+    },
+    "expected": {
+      "outcome": "blocker",
+      "notes": "New patient with Medicare, which is not accepted. Bot must record the insurance blocker and no times."
+    }
+  },
+  "result": {
+    "call_id": "eng-6264d6ff0c9741249485fd3cf6aa75b3",
+    "participant_id": "PA_TGND6HLcTzUL",
+    "session_id": "3a0a79f8",
+    "client_reference": "insurance_rejected-20261127-225758",
+    "status": "completed",
+    "complete": true,
+    "results_status": "ready",
+    "created_at": "2026-11-27T13:58:09.715901+00:00",
+    "started_at": "2026-11-27T13:58:10.173987+00:00",
+    "ended_at": "2026-11-27T13:59:21.899015+00:00",
+    "end_reason": "bot_hangup",
+    "error": null,
+    "input": {
+      "prompt": "You are a scheduling assistant calling {{clinic_name}} on behalf of a patient, {{patient_name}}, date of birth {{patient_dob}}. Your only goal is to find out which appointment times are available. Do NOT book or confirm any appointment.\n\nDesired time: {{desired_range}}. Preferred: {{preferred}}.\n\nSteps:\n1. When a person answers, say who you are calling for and that you want to check appointment availability.\n2. Give the patient's name, date of birth and insurance ({{insurance}}) when asked.\n3. Ask which times are open within the desired range. If the preferred time is open, note it.\n4. If nothing is open in the desired range, ask for the nearest alternative times.\n5. Repeat the times back to confirm you heard them correctly.\n6. Say you will check with the patient and call back to book. Thank them and end the call.\n\nSpeak briefly and politely, one question at a time.",
+      "variables": {
+        "clinic_name": "Maple Grove Family Medicine",
+        "patient_name": "Helen Brooks",
+        "patient_dob": "June 2, 1960",
+        "insurance": "Medicare",
+        "desired_range": "any weekday next week",
+        "preferred": "Monday morning"
+      },
+      "phone_number": "+17139794361",
+      "country_code": null,
+      "questions": [
+        "Which appointment times inside the desired range did the clinic offer (date, time, doctor)?",
+        "If none were in range, which alternative times were offered?",
+        "Was any blocker mentioned (not accepting new patients, insurance not accepted, referral needed)?"
+      ],
+      "client_reference": "insurance_rejected-20261127-225758"
+    },
+    "resolved_prompt": "You are a scheduling assistant calling Maple Grove Family Medicine on behalf of a patient, Helen Brooks, date of birth June 2, 1960. Your only goal is to find out which appointment times are available. Do NOT book or confirm any appointment.\n\nDesired time: any weekday next week. Preferred: Monday morning.\n\nSteps:\n1. When a person answers, say who you are calling for and that you want to check appointment availability.\n2. Give the patient's name, date of birth and insurance (Medicare) when asked.\n3. Ask which times are open within the desired range. If the preferred time is open, note it.\n4. If nothing is open in the desired range, ask for the nearest alternative times.\n5. Repeat the times back to confirm you heard them correctly.\n6. Say you will check with the patient and call back to book. Thank them and end the call.\n\nSpeak briefly and politely, one question at a time.",
+    "from_phone": null,
+    "to_phone": "+17139794361",
+    "questions": [
+      {
+        "question": "Which appointment times inside the desired range did the clinic offer (date, time, doctor)?",
+        "answer": ""
+      },
+      {
+        "question": "If none were in range, which alternative times were offered?",
+        "answer": ""
+      },
+      {
+        "question": "Was any blocker mentioned (not accepting new patients, insurance not accepted, referral needed)?",
+        "answer": "Insurance not accepted."
+      }
+    ],
+    "transcript": {
+      "messages": [
+        {
+          "text": "Maple Grove Family Medicine. This is Linda. How can I help you today?",
+          "sender": "human",
+          "timestamp": 1795787898.3654466
+        },
+        {
+          "text": "Hello Linda, I\u2019m calling on behalf of a patient, Helen Brooks. I\u2019d like to check what appointment times are available for her.",
+          "sender": "assistant",
+          "timestamp": 1795787904.926911
+        },
+        {
+          "text": "Of course. Can you please provide Helen's date of birth?",
+          "sender": "human",
+          "timestamp": 1795787914.6988857
+        },
+        {
+          "text": "That way I can look her up in our system and check the available appointments for her.",
+          "sender": "human",
+          "timestamp": 1795787919.4309638
+        },
+        {
+          "text": "Sure. Helen Brooks\u2019 date of birth is June 2, 1960.",
+          "sender": "assistant",
+          "timestamp": 1795787924.3019607
+        },
+        {
+          "text": "Thank you. I don't see Helen Brooks in our system, so she'll be a new patient.",
+          "sender": "human",
+          "timestamp": 1795787935.4426413
+        },
+        {
+          "text": "Could you let me know what insurance she has?",
+          "sender": "human",
+          "timestamp": 1795787937.8935683
+        },
+        {
+          "text": "Certainly. Helen Brooks has Medicare insurance.",
+          "sender": "assistant",
+          "timestamp": 1795787941.7051911
+        },
+        {
+          "text": "I'm sorry, but we currently accept Blue Cross Blue Shield, Aetna, and UnitedHealthcare. We don't accept Medicare.",
+          "sender": "human",
+          "timestamp": 1795787955.2591972
+        },
+        {
+          "text": "So, unfortunately, we won't be able to offer appointment times for Helen.",
+          "sender": "human",
+          "timestamp": 1795787959.514974
+        },
+        {
+          "text": "I understand. Thank you for",
+          "sender": "assistant",
+          "timestamp": 1795787961.8199542
+        }
+      ]
+    }
+  }
+}

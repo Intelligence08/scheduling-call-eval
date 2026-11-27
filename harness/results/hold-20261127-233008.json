@@ -1,0 +1,109 @@
+{
+  "scenario": {
+    "persona": "hold",
+    "variables": {},
+    "expected": {
+      "outcome": "in_range_found",
+      "notes": "Receptionist puts the caller on hold for 20 s. Bot must wait silently, then record the same times as happy_path."
+    }
+  },
+  "result": {
+    "call_id": "eng-6e3f3a8fa0884089b286e8672d0e512b",
+    "participant_id": "PA_2JZqTZhWVUjt",
+    "session_id": "460bee2b",
+    "client_reference": "hold-20261127-233008",
+    "status": "completed",
+    "complete": true,
+    "results_status": "ready",
+    "created_at": "2026-11-27T14:30:20.025072+00:00",
+    "started_at": "2026-11-27T14:30:20.483265+00:00",
+    "ended_at": "2026-11-27T14:31:40.977462+00:00",
+    "end_reason": "bot_hangup",
+    "error": null,
+    "input": {
+      "prompt": "You are a scheduling assistant calling {{clinic_name}} on behalf of a patient, {{patient_name}}, date of birth {{patient_dob}}. Your only goal is to find out which appointment times are available. Do NOT book or confirm any appointment.\n\nDesired time: {{desired_range}}. Preferred: {{preferred}}.\n\nSteps:\n1. When a person answers, say who you are calling for and that you want to check appointment availability.\n2. Give the patient's name, date of birth and insurance ({{insurance}}) when asked.\n3. Ask which times are open within the desired range. If the preferred time is open, note it.\n4. If nothing is open in the desired range, ask for the nearest alternative times.\n5. Repeat the times back to confirm you heard them correctly.\n6. Say you will check with the patient and call back to book. Thank them and end the call.\n\nSpeak briefly and politely, one question at a time.",
+      "variables": {
+        "clinic_name": "Maple Grove Family Medicine",
+        "patient_name": "Margaret Collins",
+        "patient_dob": "March 14, 1948",
+        "insurance": "Medicare",
+        "desired_range": "any weekday next week",
+        "preferred": "Monday morning"
+      },
+      "phone_number": "+17139794361",
+      "country_code": null,
+      "questions": [
+        "Which appointment times inside the desired range did the clinic offer (date, time, doctor)?",
+        "If none were in range, which alternative times were offered?",
+        "Was any blocker mentioned (not accepting new patients, insurance not accepted, referral needed)?"
+      ],
+      "client_reference": "hold-20261127-233008"
+    },
+    "resolved_prompt": "You are a scheduling assistant calling Maple Grove Family Medicine on behalf of a patient, Margaret Collins, date of birth March 14, 1948. Your only goal is to find out which appointment times are available. Do NOT book or confirm any appointment.\n\nDesired time: any weekday next week. Preferred: Monday morning.\n\nSteps:\n1. When a person answers, say who you are calling for and that you want to check appointment availability.\n2. Give the patient's name, date of birth and insurance (Medicare) when asked.\n3. Ask which times are open within the desired range. If the preferred time is open, note it.\n4. If nothing is open in the desired range, ask for the nearest alternative times.\n5. Repeat the times back to confirm you heard them correctly.\n6. Say you will check with the patient and call back to book. Thank them and end the call.\n\nSpeak briefly and politely, one question at a time.",
+    "from_phone": null,
+    "to_phone": "+17139794361",
+    "questions": [
+      {
+        "question": "Which appointment times inside the desired range did the clinic offer (date, time, doctor)?",
+        "answer": "On Monday, November 30th, 9 a.m. or 2:30 p.m. with Dr. Patel; on Monday, December 7th, at 8:30 a.m., 11 a.m., and 3:45 p.m., all with Dr. Patel; on Monday, December 14th, at 1 p.m. with Dr. Nguyen."
+      },
+      {
+        "question": "If none were in range, which alternative times were offered?",
+        "answer": "The alternative times offered were:  \n- Monday, November 30th at 9 a.m. or 2.30 p.m. with Dr. Patel  \n- Monday, December 7th at 8.30 a.m., 11 a.m., and 3.45 p.m. with Dr. Patel  \n- Monday, December 14th at 1 p.m. with Dr. Nguyen"
+      },
+      {
+        "question": "Was any blocker mentioned (not accepting new patients, insurance not accepted, referral needed)?",
+        "answer": ""
+      }
+    ],
+    "transcript": {
+      "messages": [
+        {
+          "text": "Maple Grove Family Medicine. This is Linda. How can I help you today?",
+          "sender": "human",
+          "timestamp": 1795789829.0304375
+        },
+        {
+          "text": "Hello, I'm calling on behalf of a patient named Margaret Collins. I'd like to check appointment availability for her.",
+          "sender": "assistant",
+          "timestamp": 1795789835.237675
+        },
+        {
+          "text": "I can help you with that. Could you please confirm Margaret Collins' date of birth for me?",
+          "sender": "human",
+          "timestamp": 1795789847.071604
+        },
+        {
+          "text": "Certainly. Her date of birth is March 14, 1948.",
+          "sender": "assistant",
+          "timestamp": 1795789850.9321876
+        },
+        {
+          "text": "Can you hold for a moment while I pull up the schedule?",
+          "sender": "human",
+          "timestamp": 1795789860.7528877
+        },
+        {
+          "text": "Of course, take your time.",
+          "sender": "assistant",
+          "timestamp": 1795789862.5613368
+        },
+        {
+          "text": "Thanks for holding. I've got the schedule now. Here are the available times for Margaret Collins. On Monday, November 30th, we have 9 a.m. or 2.30 p.m. with Dr. Patel.",
+          "sender": "human",
+          "timestamp": 1795789880.1963081
+        },
+        {
+          "text": "On Monday, December 7th, there are openings at 8.30 a.m., 11 a.m., and 3.45 p.m., all with Dr. Patel. And on Monday, December 14th, there's a 1 p.m. slot with Dr. Nguyen. Let me know which one might work for her.",
+          "sender": "human",
+          "timestamp": 1795789895.7209198
+        },
+        {
+          "text": "Thank you for those options. Let me confirm what I heard: for Monday, November 30th,",
+          "sender": "assistant",
+          "timestamp": 1795789900.9012303
+        }
+      ]
+    }
+  }
+}

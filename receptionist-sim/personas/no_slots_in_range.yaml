@@ -1,0 +1,5 @@
+base: friendly
+# next week fully booked; nearest ~2 weeks out
+open_slots:
+  - {in_days: 12, doctor: Dr. Patel, times: ["9:30 AM", "4:00 PM"]}
+  - {in_days: 14, doctor: Dr. Nguyen, times: ["11:15 AM"]}

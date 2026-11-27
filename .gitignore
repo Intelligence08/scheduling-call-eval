@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+receptionist-sim/active_persona.txt
+receptionist-sim/worker.log
+# Onboarding material from Health Concierge (private)
+/calls/
+/*.pdf
+.claude/settings.local.json
+.mcp.json
+docs/

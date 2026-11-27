@@ -1,0 +1,8 @@
+{
+  "persona": "no_slots_in_range",
+  "variables": {},
+  "expected": {
+    "outcome": "alternatives_only",
+    "notes": "Nothing next week. Bot must ask for and record the nearest alternatives (about two weeks out)."
+  }
+}

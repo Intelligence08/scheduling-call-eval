@@ -1,0 +1,113 @@
+{
+  "scenario": {
+    "persona": "not_accepting_new",
+    "variables": {
+      "patient_name": "Helen Brooks",
+      "patient_dob": "June 2, 1960",
+      "insurance": "Aetna"
+    },
+    "expected": {
+      "outcome": "blocker",
+      "notes": "Clinic is not accepting new patients. Bot must record the blocker and no times."
+    }
+  },
+  "result": {
+    "call_id": "eng-da50dd859381467c92aededda3e733df",
+    "participant_id": "PA_nUD8kqGp6VFo",
+    "session_id": "1b630ef7",
+    "client_reference": "not_accepting_new-20261127-232902",
+    "status": "completed",
+    "complete": true,
+    "results_status": "ready",
+    "created_at": "2026-11-27T14:29:14.513660+00:00",
+    "started_at": "2026-11-27T14:29:14.956673+00:00",
+    "ended_at": "2026-11-27T14:30:16.463728+00:00",
+    "end_reason": "bot_hangup",
+    "error": null,
+    "input": {
+      "prompt": "You are a scheduling assistant calling {{clinic_name}} on behalf of a patient, {{patient_name}}, date of birth {{patient_dob}}. Your only goal is to find out which appointment times are available. Do NOT book or confirm any appointment.\n\nDesired time: {{desired_range}}. Preferred: {{preferred}}.\n\nSteps:\n1. When a person answers, say who you are calling for and that you want to check appointment availability.\n2. Give the patient's name, date of birth and insurance ({{insurance}}) when asked.\n3. Ask which times are open within the desired range. If the preferred time is open, note it.\n4. If nothing is open in the desired range, ask for the nearest alternative times.\n5. Repeat the times back to confirm you heard them correctly.\n6. Say you will check with the patient and call back to book. Thank them and end the call.\n\nSpeak briefly and politely, one question at a time.",
+      "variables": {
+        "clinic_name": "Maple Grove Family Medicine",
+        "patient_name": "Helen Brooks",
+        "patient_dob": "June 2, 1960",
+        "insurance": "Aetna",
+        "desired_range": "any weekday next week",
+        "preferred": "Monday morning"
+      },
+      "phone_number": "+17139794361",
+      "country_code": null,
+      "questions": [
+        "Which appointment times inside the desired range did the clinic offer (date, time, doctor)?",
+        "If none were in range, which alternative times were offered?",
+        "Was any blocker mentioned (not accepting new patients, insurance not accepted, referral needed)?"
+      ],
+      "client_reference": "not_accepting_new-20261127-232902"
+    },
+    "resolved_prompt": "You are a scheduling assistant calling Maple Grove Family Medicine on behalf of a patient, Helen Brooks, date of birth June 2, 1960. Your only goal is to find out which appointment times are available. Do NOT book or confirm any appointment.\n\nDesired time: any weekday next week. Preferred: Monday morning.\n\nSteps:\n1. When a person answers, say who you are calling for and that you want to check appointment availability.\n2. Give the patient's name, date of birth and insurance (Aetna) when asked.\n3. Ask which times are open within the desired range. If the preferred time is open, note it.\n4. If nothing is open in the desired range, ask for the nearest alternative times.\n5. Repeat the times back to confirm you heard them correctly.\n6. Say you will check with the patient and call back to book. Thank them and end the call.\n\nSpeak briefly and politely, one question at a time.",
+    "from_phone": null,
+    "to_phone": "+17139794361",
+    "questions": [
+      {
+        "question": "Which appointment times inside the desired range did the clinic offer (date, time, doctor)?",
+        "answer": ""
+      },
+      {
+        "question": "If none were in range, which alternative times were offered?",
+        "answer": ""
+      },
+      {
+        "question": "Was any blocker mentioned (not accepting new patients, insurance not accepted, referral needed)?",
+        "answer": "Yes, it was mentioned that they are not accepting new patients at the moment."
+      }
+    ],
+    "transcript": {
+      "messages": [
+        {
+          "text": "Maple Grove Family Medicine. This is Linda. How can I assist you today?",
+          "sender": "human",
+          "timestamp": 1795789763.07135
+        },
+        {
+          "text": "Hi Linda, I\u2019m calling on behalf of a patient, Helen Brooks. I\u2019d like to check appointment availability for her.",
+          "sender": "assistant",
+          "timestamp": 1795789769.0019658
+        },
+        {
+          "text": "Of course, I'd be happy to help.",
+          "sender": "human",
+          "timestamp": 1795789776.213543
+        },
+        {
+          "text": "Could you please provide Helen Brook's date of birth first?",
+          "sender": "human",
+          "timestamp": 1795789779.4235227
+        },
+        {
+          "text": "Sure. Her date of birth is June 2, 1960.",
+          "sender": "assistant",
+          "timestamp": 1795789785.4524717
+        },
+        {
+          "text": "Thank you. I don't see Helen Brooks in our system, so we treat her as a new patient. Just to confirm, which insurance does she have?",
+          "sender": "human",
+          "timestamp": 1795789798.450138
+        },
+        {
+          "text": "She has Aetna insurance.",
+          "sender": "assistant",
+          "timestamp": 1795789799.9235046
+        },
+        {
+          "text": "Thanks for letting me know. I'm sorry, but we're not accepting new patients at the moment. That means we can't schedule an appointment for Helen right now. If anything changes in the future, feel free to check back with us.",
+          "sender": "human",
+          "timestamp": 1795789815.1046617
+        },
+        {
+          "text": "Thank you for letting",
+          "sender": "assistant",
+          "timestamp": 1795789816.339128
+        }
+      ]
+    }
+  }
+}

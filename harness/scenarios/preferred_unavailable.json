@@ -1,0 +1,8 @@
+{
+  "persona": "preferred_unavailable",
+  "variables": {},
+  "expected": {
+    "outcome": "in_range_found",
+    "notes": "Next week has only afternoon times Wednesday/Thursday. Preferred Monday morning is not available; bot must still record them."
+  }
+}

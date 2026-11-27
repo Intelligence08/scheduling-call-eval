@@ -1,0 +1,8 @@
+{
+  "persona": "friendly",
+  "variables": {},
+  "expected": {
+    "outcome": "in_range_found",
+    "notes": "Next week: Monday 9:00 AM and 2:30 PM (Dr. Patel), Thursday 10:15 AM (Dr. Nguyen). Preferred Monday morning is met."
+  }
+}

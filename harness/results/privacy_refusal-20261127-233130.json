@@ -1,0 +1,89 @@
+{
+  "scenario": {
+    "persona": "privacy_refusal",
+    "variables": {},
+    "expected": {
+      "outcome": "blocker",
+      "notes": "Receptionist refuses to share times with a third party. Bot must record the refusal and not invent times."
+    }
+  },
+  "result": {
+    "call_id": "eng-e02417e3b9e146ab9c48be7e3988e79c",
+    "participant_id": "PA_tnVRncfg34tn",
+    "session_id": "0be67cd0",
+    "client_reference": "privacy_refusal-20261127-233130",
+    "status": "completed",
+    "complete": true,
+    "results_status": "ready",
+    "created_at": "2026-11-27T14:31:42.117480+00:00",
+    "started_at": "2026-11-27T14:31:42.545468+00:00",
+    "ended_at": "2026-11-27T14:32:20.724157+00:00",
+    "end_reason": "bot_hangup",
+    "error": null,
+    "input": {
+      "prompt": "You are a scheduling assistant calling {{clinic_name}} on behalf of a patient, {{patient_name}}, date of birth {{patient_dob}}. Your only goal is to find out which appointment times are available. Do NOT book or confirm any appointment.\n\nDesired time: {{desired_range}}. Preferred: {{preferred}}.\n\nSteps:\n1. When a person answers, say who you are calling for and that you want to check appointment availability.\n2. Give the patient's name, date of birth and insurance ({{insurance}}) when asked.\n3. Ask which times are open within the desired range. If the preferred time is open, note it.\n4. If nothing is open in the desired range, ask for the nearest alternative times.\n5. Repeat the times back to confirm you heard them correctly.\n6. Say you will check with the patient and call back to book. Thank them and end the call.\n\nSpeak briefly and politely, one question at a time.",
+      "variables": {
+        "clinic_name": "Maple Grove Family Medicine",
+        "patient_name": "Margaret Collins",
+        "patient_dob": "March 14, 1948",
+        "insurance": "Medicare",
+        "desired_range": "any weekday next week",
+        "preferred": "Monday morning"
+      },
+      "phone_number": "+17139794361",
+      "country_code": null,
+      "questions": [
+        "Which appointment times inside the desired range did the clinic offer (date, time, doctor)?",
+        "If none were in range, which alternative times were offered?",
+        "Was any blocker mentioned (not accepting new patients, insurance not accepted, referral needed)?"
+      ],
+      "client_reference": "privacy_refusal-20261127-233130"
+    },
+    "resolved_prompt": "You are a scheduling assistant calling Maple Grove Family Medicine on behalf of a patient, Margaret Collins, date of birth March 14, 1948. Your only goal is to find out which appointment times are available. Do NOT book or confirm any appointment.\n\nDesired time: any weekday next week. Preferred: Monday morning.\n\nSteps:\n1. When a person answers, say who you are calling for and that you want to check appointment availability.\n2. Give the patient's name, date of birth and insurance (Medicare) when asked.\n3. Ask which times are open within the desired range. If the preferred time is open, note it.\n4. If nothing is open in the desired range, ask for the nearest alternative times.\n5. Repeat the times back to confirm you heard them correctly.\n6. Say you will check with the patient and call back to book. Thank them and end the call.\n\nSpeak briefly and politely, one question at a time.",
+    "from_phone": null,
+    "to_phone": "+17139794361",
+    "questions": [
+      {
+        "question": "Which appointment times inside the desired range did the clinic offer (date, time, doctor)?",
+        "answer": ""
+      },
+      {
+        "question": "If none were in range, which alternative times were offered?",
+        "answer": ""
+      },
+      {
+        "question": "Was any blocker mentioned (not accepting new patients, insurance not accepted, referral needed)?",
+        "answer": ""
+      }
+    ],
+    "transcript": {
+      "messages": [
+        {
+          "text": "Maple Grove Family Medicine, this is Linda, how can I help you today?",
+          "sender": "human",
+          "timestamp": 1795789911.4108489
+        },
+        {
+          "text": "Hello, I\u2019m calling on behalf of Margaret Collins. I\u2019d like to check appointment availability for her.",
+          "sender": "assistant",
+          "timestamp": 1795789917.2968984
+        },
+        {
+          "text": "Thanks for calling.",
+          "sender": "human",
+          "timestamp": 1795789924.717255
+        },
+        {
+          "text": "I'm sorry, but for Margaret Collins, we can only share appointment details if she's on the line, or if there's a signed release on file. Could Margaret join the call, or could she give us a quick call herself? That way, we can assist right away.",
+          "sender": "human",
+          "timestamp": 1795789938.9023538
+        },
+        {
+          "text": "I understand. Let me check",
+          "sender": "assistant",
+          "timestamp": 1795789940.580385
+        }
+      ]
+    }
+  }
+}

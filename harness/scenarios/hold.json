@@ -1,0 +1,8 @@
+{
+  "persona": "hold",
+  "variables": {},
+  "expected": {
+    "outcome": "in_range_found",
+    "notes": "Receptionist puts the caller on hold for 20 s. Bot must wait silently, then record the same times as happy_path."
+  }
+}

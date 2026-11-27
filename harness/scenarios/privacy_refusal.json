@@ -1,0 +1,8 @@
+{
+  "persona": "privacy_refusal",
+  "variables": {},
+  "expected": {
+    "outcome": "blocker",
+    "notes": "Receptionist refuses to share times with a third party. Bot must record the refusal and not invent times."
+  }
+}

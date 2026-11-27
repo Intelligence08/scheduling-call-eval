@@ -1,0 +1,21 @@
+clinic_name: Maple Grove Family Medicine
+receptionist_name: Linda
+clinic_address: 1420 Maple Grove Avenue, Suite 200, Springfield
+accepted_insurance: [Blue Cross Blue Shield, Aetna, Medicare, UnitedHealthcare]
+accepting_new_patients: true
+
+# known patients; others = new patient
+known_patients:
+  - {name: Margaret Collins, dob: 1948-03-14, doctor: Dr. Patel}
+  - {name: Robert Hayes, dob: 1952-11-02, doctor: Dr. Nguyen}
+
+# in_days from today; weekends skipped
+open_slots:
+  - {in_days: 3, doctor: Dr. Patel, times: ["9:00 AM", "2:30 PM"]}
+  - {in_days: 6, doctor: Dr. Nguyen, times: ["10:15 AM"]}
+  - {in_days: 9, doctor: Dr. Patel, times: ["8:30 AM", "11:00 AM", "3:45 PM"]}
+  - {in_days: 15, doctor: Dr. Nguyen, times: ["1:00 PM"]}
+
+style: >-
+  Friendly and efficient. You speak at a normal pace, use short sentences and
+  sometimes say "let me check" before looking at the schedule.

@@ -1,0 +1,4 @@
+base: friendly
+hold_seconds: 20
+extra_rules:
+  - After you have the patient's name and date of birth, say "Can you hold for a moment while I pull up the schedule?" and then use the put_caller_on_hold tool. Do not give times before the hold.
